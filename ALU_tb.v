@@ -1,4 +1,5 @@
 
+
 `timescale 1ns/1ps
 
 module ALU_tb;
@@ -17,6 +18,9 @@ ALU uut (
 );
 
 initial begin
+    $dumpfile("alu.vcd");
+    $dumpvars(0, ALU_tb);
+
     A = 4'd9;
     B = 4'd3;
 
